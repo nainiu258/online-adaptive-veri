@@ -4,9 +4,9 @@ import json
 
 import numpy as np
 
-SRC = "/data/workspace/chenpengfei/dspark_longbench/step_breakdown_calib.json"
-OUT_MD = "/data/workspace/chenpengfei/dspark_longbench/step_tables_calibrated.md"
-OUT_TSV = "/data/workspace/chenpengfei/dspark_longbench/step_tables_calibrated.tsv"
+SRC = "/data/workspace/chenpengfei/dspark_longbench/results/step_breakdown_calib.json"
+OUT_MD = "/data/workspace/chenpengfei/dspark_longbench/results/step_tables_calibrated.md"
+OUT_TSV = "/data/workspace/chenpengfei/dspark_longbench/results/step_tables_calibrated.tsv"
 
 PICKS = [
     (3, "early steady state"),

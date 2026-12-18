@@ -41,7 +41,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="/data/workspace/chenpengfei/datasets/LongBench-v2/data.json")
     ap.add_argument("--tokenizer", default="/data/hf_models/Qwen3-8B")
-    ap.add_argument("--out", default="/data/workspace/chenpengfei/dspark_longbench/prompts.jsonl")
+    ap.add_argument("--out", default="/data/workspace/chenpengfei/dspark_longbench/data/prompts.jsonl")
     ap.add_argument("--num-samples", type=int, default=30)
     ap.add_argument("--min-context-tokens", type=int, default=4000)
     ap.add_argument("--max-context-tokens", type=int, default=39000)

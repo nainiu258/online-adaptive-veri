@@ -115,7 +115,7 @@ def _align(records: list[dict], m) -> tuple[list[dict], str | None]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["baseline", "adaptive"], required=True)
-    ap.add_argument("--prompts", default="/data/workspace/chenpengfei/dspark_longbench/prompts.jsonl")
+    ap.add_argument("--prompts", default="/data/workspace/chenpengfei/dspark_longbench/data/prompts.jsonl")
     ap.add_argument("--out", required=True)
     ap.add_argument("--max-tokens", type=int, default=256)
     ap.add_argument("--max-model-len", type=int, default=40960)

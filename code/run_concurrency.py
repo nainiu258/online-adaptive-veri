@@ -15,7 +15,7 @@ from vllm import LLM, SamplingParams
 
 TARGET = "/data/hf_models/Qwen3-8B"
 DRAFT = "/data/hf_models/dspark_qwen3_8b_block7"
-PROMPTS = "/data/workspace/chenpengfei/dspark_longbench/short_prompts.jsonl"
+PROMPTS = "/data/workspace/chenpengfei/dspark_longbench/data/short_prompts.jsonl"
 
 BUDGETS: list[dict] = []
 COST_DIAGNOSTICS = False

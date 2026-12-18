@@ -21,8 +21,8 @@ from vllm.v1.worker.gpu.spec_decode.adaptive_verification import (
 
 TARGET = "/data/hf_models/Qwen3-8B"
 DRAFT = "/data/hf_models/dspark_qwen3_8b_block7"
-PROMPTS = "/data/workspace/chenpengfei/dspark_longbench/short_prompts.jsonl"
-OUT = "/data/workspace/chenpengfei/dspark_longbench/step_breakdown.json"
+PROMPTS = "/data/workspace/chenpengfei/dspark_longbench/data/short_prompts.jsonl"
+OUT = "/data/workspace/chenpengfei/dspark_longbench/results/step_breakdown.json"
 
 STEPS: list[dict] = []
 REQ_STEP: dict[str, int] = defaultdict(int)

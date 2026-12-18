@@ -22,8 +22,8 @@ from vllm.v1.worker.gpu.spec_decode.dspark.speculator import DSparkSpeculator
 
 TARGET = "/data/hf_models/Qwen3-8B"
 DRAFT = "/data/hf_models/dspark_qwen3_8b_block7"
-PROMPTS = "/data/workspace/chenpengfei/dspark_longbench/short_prompts.jsonl"
-OUT_JSON = "/data/workspace/chenpengfei/dspark_longbench/step_breakdown_calib.json"
+PROMPTS = "/data/workspace/chenpengfei/dspark_longbench/data/short_prompts.jsonl"
+OUT_JSON = "/data/workspace/chenpengfei/dspark_longbench/results/step_breakdown_calib.json"
 
 LR = 0.05
 BIAS = None

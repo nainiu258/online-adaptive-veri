@@ -147,12 +147,12 @@ Brier 0.130，log-loss 0.399，**ECE(10 bins) 0.038**。
 
 ```bash
 cd /data/workspace/chenpengfei/vllm
-.venv/bin/python -I /data/workspace/chenpengfei/dspark_longbench/prepare_longbench.py
+.venv/bin/python -I /data/workspace/chenpengfei/dspark_longbench/code/prepare_longbench.py
 CUDA_VISIBLE_DEVICES=<idle> .venv/bin/python -I \
-  /data/workspace/chenpengfei/dspark_longbench/run_eval.py --mode baseline \
-  --out /data/workspace/chenpengfei/dspark_longbench/results_baseline.jsonl
+  /data/workspace/chenpengfei/dspark_longbench/code/run_eval.py --mode baseline \
+  --out /data/workspace/chenpengfei/dspark_longbench/results/results_baseline.jsonl
 CUDA_VISIBLE_DEVICES=<idle> .venv/bin/python -I \
-  /data/workspace/chenpengfei/dspark_longbench/run_eval.py --mode adaptive \
-  --out /data/workspace/chenpengfei/dspark_longbench/results_adaptive.jsonl
-.venv/bin/python -I /data/workspace/chenpengfei/dspark_longbench/analyze.py
+  /data/workspace/chenpengfei/dspark_longbench/code/run_eval.py --mode adaptive \
+  --out /data/workspace/chenpengfei/dspark_longbench/results/results_adaptive.jsonl
+.venv/bin/python -I /data/workspace/chenpengfei/dspark_longbench/code/analyze.py
 ```

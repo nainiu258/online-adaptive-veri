@@ -5,8 +5,8 @@ import math
 
 import numpy as np
 
-BASE = "/data/workspace/chenpengfei/dspark_longbench/results_baseline.jsonl"
-ADAPT = "/data/workspace/chenpengfei/dspark_longbench/results_adaptive.jsonl"
+BASE = "/data/workspace/chenpengfei/dspark_longbench/results/results_baseline.jsonl"
+ADAPT = "/data/workspace/chenpengfei/dspark_longbench/results/results_adaptive.jsonl"
 
 
 def load(path):

@@ -7,12 +7,13 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+RESULTS = ROOT / "results"
 OUT = Path(__file__).resolve().parent
 sources = {}
 
 
 def load(name):
-    path = ROOT / name
+    path = RESULTS / name
     sources[name] = hashlib.sha256(path.read_bytes()).hexdigest()
     return json.loads(path.read_text())
 

@@ -4,9 +4,9 @@ import json
 
 import numpy as np
 
-SRC = "/data/workspace/chenpengfei/dspark_longbench/step_breakdown.json"
-OUT_MD = "/data/workspace/chenpengfei/dspark_longbench/step_tables.md"
-OUT_TSV = "/data/workspace/chenpengfei/dspark_longbench/step_tables.tsv"
+SRC = "/data/workspace/chenpengfei/dspark_longbench/results/step_breakdown.json"
+OUT_MD = "/data/workspace/chenpengfei/dspark_longbench/results/step_tables.md"
+OUT_TSV = "/data/workspace/chenpengfei/dspark_longbench/results/step_tables.tsv"
 
 # call, label
 PICKS = [

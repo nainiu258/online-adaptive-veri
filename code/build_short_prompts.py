@@ -8,8 +8,8 @@ from transformers.utils import logging as hf_logging
 
 hf_logging.set_verbosity_error()
 
-SRC = "/data/workspace/chenpengfei/dspark_longbench/prompts.jsonl"
-OUT = "/data/workspace/chenpengfei/dspark_longbench/short_prompts.jsonl"
+SRC = "/data/workspace/chenpengfei/dspark_longbench/data/prompts.jsonl"
+OUT = "/data/workspace/chenpengfei/dspark_longbench/data/short_prompts.jsonl"
 TARGETS = [1800, 2400, 3000, 3600]
 
 

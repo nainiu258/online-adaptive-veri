@@ -29,7 +29,7 @@ from vllm.v1.worker.gpu.spec_decode.dspark.speculator import DSparkSpeculator
 
 TARGET = "/data/hf_models/Qwen3-8B"
 DRAFT = "/data/hf_models/dspark_qwen3_8b_block7"
-PROMPTS = "/data/workspace/chenpengfei/dspark_longbench/short_prompts.jsonl"
+PROMPTS = "/data/workspace/chenpengfei/dspark_longbench/data/short_prompts.jsonl"
 
 BIAS = np.zeros(7, dtype=np.float64)
 RAW: dict[str, list[float]] = {}
